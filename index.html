@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API via CEP</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="api.js" defer></script>
+
+    <title>Document</title>
+</head>
+
+<body>
+    <main>
+        <div class="container-geral">
+            <div class="lado-esquerdo">
+            </div>
+
+            <div class="lado-direito">
+                <input type="text" name="cep" id="cep" placeholder="Digite o Cep">
+                <input type="text" name="estado" id="estado" disabled>
+                <input type="text" name="cidade" id="cidade" disabled>
+                <input type="text" name="bairro" id="bairro" disabled>
+                <input type="text" name="endereco" id="endereco" disabled>
+
+                <button type="submit" id="btn" onclick="coletarDados()">Pesquisar</button>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
